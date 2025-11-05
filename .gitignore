@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+figures/
+*.pkl
+*.joblib
+.env
+data/*.zip
